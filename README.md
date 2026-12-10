@@ -14,7 +14,7 @@
 
 ## 🌐 Socials:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/maheshray))
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:maheshray0640@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/maheshray1221)
 
@@ -62,7 +62,7 @@
 - Identified **$2.71M in unsold inventory** and **65.69% purchase concentration** in the top 10 vendors
 - Bulk orders cut unit cost by **~72%** ($10.78 vs $39.06); flagged **198 low-sales, high-margin brands** for promotion
 - Validated a **31.17% vs 41.55%** profit-margin gap using hypothesis testing & 95% confidence intervals
-- 🔗 [View Project](https://github.com/maheshray1221/YOUR-REPO-NAME)
+- 🔗 [View Project]([https://github.com/maheshray1221/YOUR-REPO-NAME](https://github.com/maheshray1221/Vendor-Performance-Analysis))
 
 ### 🛍️ Customer Shopping Behavior Analysis
 `Python` `Pandas` `PostgreSQL` `SQL` `Power BI` `DAX`
@@ -70,7 +70,7 @@
 - Subscribers (27%) spend about the same as non-subscribers (**$59.49 vs $59.87**); Young Adults drive the highest revenue (**~27%**)
 - Flagged **839 high-spending discount users**; recommended loyalty rewards & a discount policy review
 - Interactive **Power BI dashboard** with DAX KPIs and slicers (subscription, gender, category, shipping type)
-- 🔗 [View Project](https://github.com/maheshray1221/YOUR-REPO-NAME)
+- 🔗 [View Project]([https://github.com/maheshray1221/YOUR-REPO-NAME](https://github.com/maheshray1221/customer-behavior-analysis))
 
 > 📌 More projects are pinned on my profile — check the repositories tab!
 
